@@ -1,7 +1,7 @@
 # Hi, I'm Bruno Ramos 👋
 
 Software Engineer focused on backend development with **Java/Spring Boot**
-and **TypeScript/Node.js**. Computer Science @ UFCG (Federal University of
+and **TypeScript/Node.js**. Computer Science BSc @ UFCG (Federal University of
 Campina Grande, Brazil).
 
 - 💼 Interested in: Backend & Platform Engineering, distributed systems
